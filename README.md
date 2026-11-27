@@ -16,14 +16,14 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 ## Avant la mise en ligne (3 étapes)
 
 1. **Ajoute ta photo.** Mets ta photo dans `images/photo.jpg`. Le format carré est conseillé (800 × 800 px, moins de 200 Ko). Tant que la photo n'est pas là, le site affiche tes initiales « AS ».
-2. **Remplace le domaine.** Dans `index.html`, `robots.txt` et `sitemap.xml`, remplace toutes les occurrences de `https://VOTRE-DOMAINE.com` par ton adresse réelle, par exemple `https://www.sanohtech.com`. Dans un éditeur de code, utilise la fonction « Rechercher et remplacer dans tous les fichiers ».
-3. **Héberge le site en HTTPS.** Netlify, Vercel et GitHub Pages sont gratuits et activent le HTTPS automatiquement. Il suffit de glisser-déposer le dossier sur Netlify (app.netlify.com/drop).
+2. **Adresse du site.** Le site est publié avec GitHub Pages à l'adresse https://papasidiki.github.io/mon-portefolio/. Cette adresse est déjà inscrite dans `index.html`, `robots.txt` et `sitemap.xml`. Si tu prends plus tard un nom de domaine (par exemple sanohtech.com), remplace-la partout par la nouvelle.
+3. **Mises à jour.** Chaque modification envoyée sur la branche `main` du dépôt est mise en ligne automatiquement en une à deux minutes.
 
 ## Google Search Console
 
 1. Ajoute ton domaine sur https://search.google.com/search-console
 2. Choisis la vérification par « balise HTML ». Dans `index.html`, décommente la ligne `google-site-verification` et colle le code qui t'est donné.
-3. Soumets le sitemap : `https://ton-domaine/sitemap.xml`
+3. Soumets le sitemap : `https://papasidiki.github.io/mon-portefolio/sitemap.xml`. Avec une adresse en sous-dossier, Google ne lit pas le `robots.txt` : la soumission du sitemap dans Search Console est donc l'étape importante.
 
 Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient Aboubacar Sidiki Sanoh, SanohTech et tes profils sociaux, et aident Google à comprendre ces liens. En revanche, rien ne garantit l'apparition d'un Knowledge Panel : Google en décide seul.
 
