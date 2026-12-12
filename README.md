@@ -22,11 +22,12 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 
 ## Google Search Console
 
-1. Ajoute ton domaine sur https://search.google.com/search-console
-2. Choisis la vérification par « balise HTML ». Dans `index.html`, décommente la ligne `google-site-verification` et colle le code qui t'est donné.
-3. Soumets le sitemap : `https://papasidiki.github.io/mon-portefolio/sitemap.xml`. Avec une adresse en sous-dossier, Google ne lit pas le `robots.txt` : la soumission du sitemap dans Search Console est donc l'étape importante.
+- **Fait (12 déc. 2026)** : propriété « Préfixe de l'URL » `https://papasidiki.github.io/mon-portefolio/` validée par le fichier `googlea8d63ae3dd60c59b.html` (ne pas le supprimer), sitemap `sitemap.xml` envoyé, indexation de la page d'accueil demandée.
+- **À suivre** : rapports « Sitemaps », « Pages » et « Performances » dans Search Console. Avec une adresse en sous-dossier, Google ne lit pas le `robots.txt` : c'est la soumission du sitemap qui compte.
 
-Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient Aboubacar Sidiki Sanoh, SanohTech et tes profils sociaux, et aident Google à comprendre ces liens. En revanche, rien ne garantit l'apparition d'un Knowledge Panel : Google en décide seul.
+Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient Aboubacar Sidiki Sanoh, SanohTech et tes profils sociaux (Facebook, TikTok, Instagram, YouTube, LinkedIn, GitHub), et aident Google à comprendre ces liens. Les variantes de ton nom (Aboubakar, Sidiki Sanoh, Sanoh Aboubacar…) sont déclarées dans `alternateName`. Pour en ajouter une, complète cette liste en haut de `index.html`. En revanche, rien ne garantit l'apparition d'un Knowledge Panel : Google en décide seul.
+
+Le logo de SanohTech déclaré à Google est `images/apple-touch-icon.png` (Google n'accepte pas le SVG comme logo). Pour mettre un nouveau logo, remplace ce fichier par un PNG carré (180 × 180 px ou plus) en gardant le même nom.
 
 ## Formulaire de contact
 
