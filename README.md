@@ -11,6 +11,7 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 | `images/apple-touch-icon.png` | Icône affichée quand on ajoute le site à l'écran d'accueil d'un iPhone |
 | `images/og-image.png` | Image d'aperçu quand le lien est partagé (WhatsApp, Facebook, LinkedIn…) |
 | `images/photo.jpg` | Ta photo professionnelle (carré 800 × 800, recadrée sur le visage) |
+| `googlea8d63ae3dd60c59b.html` | Fichier de vérification Google Search Console : **ne pas supprimer** |
 | `robots.txt`, `sitemap.xml` | Fichiers pour les moteurs de recherche (Google) |
 
 ## Avant la mise en ligne (3 étapes)
