@@ -30,7 +30,8 @@
 <meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self' https://formspree.io">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="images/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,7 +84,8 @@
       "alternateName": ["Sanoh Tech", "SanohTech Astuce", "Sanoh Tech Astuce", "Sanohtech"],
       "slogan": "La technologie. La connaissance. L'avenir.",
       "url": "https://papasidiki.github.io/mon-portefolio/",
-      "logo": {"@type": "ImageObject", "url": "https://papasidiki.github.io/mon-portefolio/images/apple-touch-icon.png", "width": 180, "height": 180},
+      "logo": {"@type": "ImageObject", "url": "https://papasidiki.github.io/mon-portefolio/images/logo.png", "width": 1024, "height": 1024},
+      "image": "https://papasidiki.github.io/mon-portefolio/images/logo.png",
       "founder": {"@id": "https://papasidiki.github.io/mon-portefolio/#person"},
       "sameAs": [
         "https://www.facebook.com/SanohTech",
@@ -145,7 +147,7 @@ p{margin:0}
 .top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:12px;padding:10px 20px;max-width:1200px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px "Space Grotesk",sans-serif;margin-right:auto}
-.brand svg{width:30px;height:30px}
+.brand img{width:30px;height:30px;border-radius:7px}
 .iconbtn{width:44px;height:44px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .iconbtn .ico{width:20px;height:20px}
 .i-moon{display:none}
@@ -212,7 +214,7 @@ p{margin:0}
 .st .wrap{position:relative;z-index:1;display:grid;gap:36px}
 .st .eyebrow{color:#9db4ff}
 .st h2{font-size:clamp(48px,11vw,96px);letter-spacing:-.035em;display:flex;align-items:center;gap:.25em;margin-bottom:12px}
-.st h2 svg{width:.85em;height:.85em;flex:none}
+.st h2 img{width:.85em;height:.85em;flex:none;border-radius:.18em}
 .st .slogan{font-family:"Space Grotesk",sans-serif;font-size:clamp(19px,2.6vw,24px);margin-bottom:22px;color:#fff}
 .st .body p{color:var(--deepmute);margin-bottom:14px;max-width:62ch}
 .lineage{background:#ffffff0a;border:1px solid #ffffff1f;border-radius:20px;padding:28px;text-align:center;display:grid;gap:10px;justify-items:center;align-content:center}
@@ -348,7 +350,7 @@ footer small{color:var(--mute);font-size:13px;border-top:1px solid var(--line);p
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#accueil" aria-label="Aboubacar Sidiki Sanoh — accueil"><svg aria-hidden="true"><use href="#logo"/></svg>SanohTech</a>
+    <a class="brand" href="#accueil" aria-label="Aboubacar Sidiki Sanoh — accueil"><img src="images/favicon-192.png" alt="" width="30" height="30">SanohTech</a>
     <nav class="menu" id="menu" aria-label="Navigation principale">
       <ul>
         <li><a href="#accueil">Accueil</a></li>
@@ -479,7 +481,7 @@ footer small{color:var(--mute);font-size:13px;border-top:1px solid var(--line);p
   <div class="wrap">
     <div class="body">
       <p class="eyebrow">La marque</p>
-      <h2 id="h-sanohtech"><svg aria-hidden="true"><use href="#logo"/></svg>SanohTech</h2>
+      <h2 id="h-sanohtech"><img src="images/favicon-192.png" alt="" width="192" height="192">SanohTech</h2>
       <p class="slogan">La technologie. La connaissance. L'avenir.</p>
       <p>SanohTech est la marque que je construis progressivement autour de ma passion pour l'informatique, la technologie, la création de contenu et la formation.</p>
       <p>Aujourd'hui, SanohTech est présent sur plusieurs réseaux sociaux à travers des contenus et conseils technologiques.</p>

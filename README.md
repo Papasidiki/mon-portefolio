@@ -7,8 +7,10 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 | Fichier | Rôle |
 |---|---|
 | `index.html` | Le site complet : contenu, styles et scripts |
-| `favicon.svg` | Icône du site (bouclier « S » SanohTech) |
+| `images/logo.png` | Logo complet SanohTech (1024 × 1024), déclaré à Google comme logo de la marque |
+| `images/favicon-48.png`, `images/favicon-192.png` | Icône du site (monogramme « ST ») : onglet du navigateur, menu, section SanohTech |
 | `images/apple-touch-icon.png` | Icône affichée quand on ajoute le site à l'écran d'accueil d'un iPhone |
+| `favicon.svg` | Ancienne icône (bouclier « S »), plus utilisée |
 | `images/og-image.png` | Image d'aperçu quand le lien est partagé (WhatsApp, Facebook, LinkedIn…) |
 | `images/photo.jpg` | Ta photo professionnelle (carré 800 × 800, recadrée sur le visage) |
 | `googlea8d63ae3dd60c59b.html` | Fichier de vérification Google Search Console : **ne pas supprimer** |
@@ -27,7 +29,7 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 
 Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient Aboubacar Sidiki Sanoh, SanohTech et tes profils sociaux (Facebook, TikTok, Instagram, YouTube, LinkedIn, GitHub), et aident Google à comprendre ces liens. Les variantes de ton nom (Aboubakar, Sidiki Sanoh, Sanoh Aboubacar…) sont déclarées dans `alternateName`. Pour en ajouter une, complète cette liste en haut de `index.html`. En revanche, rien ne garantit l'apparition d'un Knowledge Panel : Google en décide seul.
 
-Le logo de SanohTech déclaré à Google est `images/apple-touch-icon.png` (Google n'accepte pas le SVG comme logo). Pour mettre un nouveau logo, remplace ce fichier par un PNG carré (180 × 180 px ou plus) en gardant le même nom.
+Le logo de SanohTech déclaré à Google est `images/logo.png` (Google n'accepte pas le SVG comme logo). Pour le changer, remplace ce fichier par un PNG carré (au moins 512 × 512 px) en gardant le même nom, et remplace aussi les icônes `favicon-48.png`, `favicon-192.png` et `apple-touch-icon.png`.
 
 ## Formulaire de contact
 
