@@ -10,12 +10,12 @@ Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèq
 | `favicon.svg` | Icône du site (bouclier « S » SanohTech) |
 | `images/apple-touch-icon.png` | Icône affichée quand on ajoute le site à l'écran d'accueil d'un iPhone |
 | `images/og-image.png` | Image d'aperçu quand le lien est partagé (WhatsApp, Facebook, LinkedIn…) |
-| `images/photo.jpg` | **À ajouter : ta photo professionnelle** |
+| `images/photo.jpg` | Ta photo professionnelle (carré 800 × 800, recadrée sur le visage) |
 | `robots.txt`, `sitemap.xml` | Fichiers pour les moteurs de recherche (Google) |
 
 ## Avant la mise en ligne (3 étapes)
 
-1. **Ajoute ta photo.** Mets ta photo dans `images/photo.jpg`. Le format carré est conseillé (800 × 800 px, moins de 200 Ko). Tant que la photo n'est pas là, le site affiche tes initiales « AS ».
+1. **Photo.** Ta photo est dans `images/photo.jpg` (carré 800 × 800 px, environ 115 Ko). Pour la changer, remplace ce fichier en gardant le même nom. Si le fichier manque, le site affiche tes initiales « AS ».
 2. **Adresse du site.** Le site est publié avec GitHub Pages à l'adresse https://papasidiki.github.io/mon-portefolio/. Cette adresse est déjà inscrite dans `index.html`, `robots.txt` et `sitemap.xml`. Si tu prends plus tard un nom de domaine (par exemple sanohtech.com), remplace-la partout par la nouvelle.
 3. **Mises à jour.** Chaque modification envoyée sur la branche `main` du dépôt est mise en ligne automatiquement en une à deux minutes.
 
