@@ -1,0 +1,5 @@
+{%- case include.nom -%}
+{%- when "guinee" -%}<svg class="flag" viewBox="0 0 24 16" role="img" aria-label="Drapeau de la Guinée"><rect width="8" height="16" fill="#ce1126"/><rect x="8" width="8" height="16" fill="#fcd116"/><rect x="16" width="8" height="16" fill="#009460"/></svg>
+{%- when "tunisie" -%}<svg class="flag" viewBox="0 0 24 16" role="img" aria-label="Drapeau de la Tunisie"><rect width="24" height="16" fill="#e70013"/><circle cx="12" cy="8" r="5" fill="#fff"/><circle cx="12.4" cy="8" r="3.7" fill="#e70013"/><circle cx="13.3" cy="8" r="3" fill="#fff"/><path d="M12.2 8l2.6-.9-1.6 2.2V6.7l1.6 2.2z" fill="#e70013"/></svg>
+{%- else -%}<svg class="ico" aria-hidden="true"><use href="#i-{{ include.nom | default: 'check' }}"/></svg>
+{%- endcase -%}
