@@ -1,0 +1,27 @@
+titre: "Suivez SanohTech"
+sous_titre: "Astuces, conseils et contenus technologiques sur toutes mes plateformes."
+liste:
+  - plateforme: "facebook"
+    nom: "Aboubacar Sidiki Sanoh"
+    lien: "https://www.facebook.com/SanohTech"
+    accueil: true
+  - plateforme: "tiktok"
+    nom: "SanohTech Astuce"
+    lien: "https://www.tiktok.com/@sanohtech_astuce"
+    accueil: true
+  - plateforme: "instagram"
+    nom: "SanohTech Astuce"
+    lien: "https://www.instagram.com/sanohtech_astuce"
+    accueil: true
+  - plateforme: "youtube"
+    nom: "Sanoh Tech"
+    lien: "https://www.youtube.com/@sanoh_tech"
+    accueil: true
+  - plateforme: "linkedin"
+    nom: "Aboubacar Sidiki Sanoh"
+    lien: "https://www.linkedin.com/in/aboubacar-sidiki-sanoh-b667ab3a8"
+    accueil: true
+  - plateforme: "github"
+    nom: "papasidiki"
+    lien: "https://github.com/papasidiki"
+    accueil: false

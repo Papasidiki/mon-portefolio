@@ -1,0 +1,8 @@
+# Fichier technique (non modifiable dans Pages CMS) : nom affiché, couleur et logo de chaque plateforme.
+facebook: { label: "Facebook", cls: "fb" }
+tiktok: { label: "TikTok", cls: "tt" }
+instagram: { label: "Instagram", cls: "ig" }
+youtube: { label: "YouTube", cls: "yt" }
+linkedin: { label: "LinkedIn", cls: "li" }
+github: { label: "GitHub", cls: "gh" }
+x: { label: "X", cls: "x" }

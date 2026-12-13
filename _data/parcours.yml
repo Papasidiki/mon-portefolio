@@ -1,0 +1,43 @@
+titre: "De la Guinée à la Tunisie"
+sous_titre: "Les grandes étapes, d'hier à demain."
+etapes:
+  - icone: "guinee"
+    quand: "Guinée"
+    titre: "Parcours scolaire"
+    points:
+      - "Excellent parcours académique"
+      - "Obtention du baccalauréat"
+      - "Bon classement au baccalauréat"
+    a_venir: false
+  - icone: "cap"
+    quand: "Bourse d'études"
+    titre: "Guinée → Tunisie"
+    points:
+      - "Lauréat d'une bourse d'études guinéenne pour la Tunisie"
+    a_venir: false
+  - icone: "tunisie"
+    quand: "Université de Jendouba"
+    titre: "Informatique appliquée à la gestion"
+    points:
+      - "Étudiant en Informatique appliquée à la gestion"
+      - "Excellents résultats universitaires"
+      - "Major de promotion en première année"
+    a_venir: false
+  - icone: "laptop"
+    quand: "Aujourd'hui"
+    titre: "Étudiant · Créateur · Formateur"
+    points:
+      - "Création de contenu technologique"
+      - "Formation en ligne"
+      - "Développement de SanohTech"
+      - "Construction d'une communauté sur les réseaux sociaux"
+    a_venir: false
+  - icone: "shield"
+    quand: "Demain"
+    titre: "Cybersécurité"
+    points:
+      - "Approfondir mes compétences"
+      - "Me spécialiser progressivement"
+      - "Former les jeunes"
+      - "Développer SanohTech dans le domaine de la cybersécurité"
+    a_venir: true

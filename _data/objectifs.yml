@@ -1,0 +1,12 @@
+titre: "Trois étapes"
+sous_titre: "Une progression réaliste, de mes études à la cybersécurité."
+etapes:
+  - quand: "Aujourd'hui"
+    titre: "Construire"
+    texte: "Continuer mes études en informatique et développer mes compétences techniques."
+  - quand: "Demain"
+    titre: "Me spécialiser"
+    texte: "Approfondir mes connaissances en réseaux, systèmes, sécurité informatique et technologies numériques."
+  - quand: "À long terme"
+    titre: "Transmettre et protéger"
+    texte: "Me spécialiser en cybersécurité et développer SanohTech pour contribuer à la formation des jeunes."
