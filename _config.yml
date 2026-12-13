@@ -1,0 +1,8 @@
+# Configuration de GitHub Pages (Jekyll). Le contenu du site est dans le dossier _data,
+# modifiable sans code depuis Pages CMS : https://app.pagescms.org
+title: "Aboubacar Sidiki Sanoh | SanohTech"
+lang: fr
+timezone: Africa/Tunis
+exclude:
+  - README.md
+  - .pages.yml

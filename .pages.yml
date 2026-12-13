@@ -1,0 +1,224 @@
+# Tableau de bord Pages CMS (https://app.pagescms.org).
+# Chaque entrée ci-dessous devient une rubrique du tableau de bord.
+
+media:
+  input: images
+  output: /mon-portefolio/images
+
+components:
+  icone:
+    label: Icône
+    type: select
+    options:
+      values:
+        - { value: cap, label: "Diplôme / études" }
+        - { value: trophy, label: "Trophée / récompense" }
+        - { value: code, label: "Code / informatique" }
+        - { value: teach, label: "Formation / tableau" }
+        - { value: video, label: "Vidéo / contenu" }
+        - { value: shield, label: "Bouclier / cybersécurité" }
+        - { value: globe, label: "Monde / international" }
+        - { value: rocket, label: "Fusée / lancement" }
+        - { value: phone, label: "Téléphone / réseaux" }
+        - { value: users, label: "Communauté" }
+        - { value: laptop, label: "Ordinateur" }
+        - { value: pin, label: "Lieu" }
+        - { value: check, label: "Validé" }
+
+content:
+  - name: profil
+    label: "1. Profil & accueil"
+    type: file
+    path: _data/profil.yml
+    fields:
+      - { name: nom, label: "Nom complet", type: string, required: true }
+      - { name: accroche, label: "Petite ligne au-dessus du nom", type: string }
+      - { name: roles, label: "Rôles (sous le nom)", type: string }
+      - { name: intro, label: "Texte d'introduction", type: text }
+      - { name: ambition, label: "Ambition (texte grisé)", type: text }
+      - { name: photo, label: "Photo de profil (carrée, 800 × 800 conseillé)", type: image }
+      - { name: badge_1, label: "Badge 1 autour de la photo", type: string }
+      - { name: badge_2, label: "Badge 2 autour de la photo", type: string }
+      - name: variantes
+        label: "Autres façons d'écrire mon nom (pour Google)"
+        type: string
+        list: true
+      - { name: whatsapp, label: "Numéro WhatsApp (chiffres seulement, avec l'indicatif, ex. 224624704777)", type: string }
+      - { name: whatsapp_affiche, label: "Numéro WhatsApp affiché (ex. +224 624 704 777)", type: string }
+      - { name: formspree, label: "Adresse Formspree (laisser vide pour recevoir les messages par WhatsApp)", type: string }
+
+  - name: apropos
+    label: "2. À propos"
+    type: file
+    path: _data/apropos.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - name: paragraphes
+        label: Paragraphes
+        type: text
+        list: true
+      - name: points_cles
+        label: "Points clés (encadrés à droite)"
+        type: object
+        list: true
+        fields:
+          - { name: icone, component: icone }
+          - { name: titre, label: Titre, type: string }
+          - { name: detail, label: Détail, type: string }
+
+  - name: parcours
+    label: "3. Parcours"
+    type: file
+    path: _data/parcours.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: sous_titre, label: "Sous-titre", type: string }
+      - name: etapes
+        label: Étapes
+        type: object
+        list: true
+        fields:
+          - name: icone
+            label: Icône
+            type: select
+            options:
+              values:
+                - { value: guinee, label: "Drapeau de la Guinée" }
+                - { value: tunisie, label: "Drapeau de la Tunisie" }
+                - { value: cap, label: "Diplôme / études" }
+                - { value: trophy, label: "Trophée / récompense" }
+                - { value: code, label: "Code / informatique" }
+                - { value: teach, label: "Formation" }
+                - { value: video, label: "Vidéo / contenu" }
+                - { value: shield, label: "Bouclier / cybersécurité" }
+                - { value: globe, label: "Monde / international" }
+                - { value: rocket, label: "Fusée / lancement" }
+                - { value: laptop, label: "Ordinateur" }
+                - { value: pin, label: "Lieu" }
+          - { name: quand, label: "Quand / où (petit texte bleu)", type: string }
+          - { name: titre, label: Titre, type: string }
+          - name: points
+            label: Points
+            type: string
+            list: true
+          - { name: a_venir, label: "Étape à venir (mise en couleur)", type: boolean }
+
+  - name: activites
+    label: "4. Activités"
+    type: file
+    path: _data/activites.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: sous_titre, label: "Sous-titre", type: string }
+      - name: cartes
+        label: Activités
+        type: object
+        list: true
+        fields:
+          - { name: icone, component: icone }
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+
+  - name: sanohtech
+    label: "5. SanohTech"
+    type: file
+    path: _data/sanohtech.yml
+    fields:
+      - { name: slogan, label: Slogan, type: string }
+      - name: paragraphes
+        label: Paragraphes
+        type: text
+        list: true
+
+  - name: realisations
+    label: "6. Réalisations"
+    type: file
+    path: _data/realisations.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: sous_titre, label: "Sous-titre", type: string }
+      - name: liste
+        label: Réalisations
+        type: object
+        list: true
+        fields:
+          - { name: icone, component: icone }
+          - { name: texte, label: Texte, type: string }
+          - { name: lien, label: "Lien (facultatif : vidéo, certificat, projet…)", type: string }
+
+  - name: vision
+    label: "7. Vision"
+    type: file
+    path: _data/vision.yml
+    fields:
+      - name: mots
+        label: "Mots du grand titre (ex. Apprendre.)"
+        type: string
+        list: true
+      - name: paragraphes
+        label: Paragraphes
+        type: text
+        list: true
+      - { name: phrase_forte, label: "Phrase mise en valeur", type: text }
+
+  - name: objectifs
+    label: "8. Objectifs"
+    type: file
+    path: _data/objectifs.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: sous_titre, label: "Sous-titre", type: string }
+      - name: etapes
+        label: Objectifs
+        type: object
+        list: true
+        fields:
+          - { name: quand, label: "Quand (ex. Demain)", type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+
+  - name: reseaux
+    label: "9. Réseaux sociaux"
+    type: file
+    path: _data/reseaux.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: sous_titre, label: "Sous-titre", type: string }
+      - name: liste
+        label: Comptes
+        type: object
+        list: true
+        fields:
+          - name: plateforme
+            label: Plateforme
+            type: select
+            options:
+              values:
+                - { value: facebook, label: Facebook }
+                - { value: tiktok, label: TikTok }
+                - { value: instagram, label: Instagram }
+                - { value: youtube, label: YouTube }
+                - { value: linkedin, label: LinkedIn }
+                - { value: github, label: GitHub }
+                - { value: x, label: "X (Twitter)" }
+          - { name: nom, label: "Nom du compte affiché", type: string }
+          - { name: lien, label: "Adresse complète (https://…)", type: string }
+          - { name: accueil, label: "Afficher aussi l'icône en haut de la page d'accueil", type: boolean }
+
+  - name: communaute
+    label: "10. Communauté"
+    type: file
+    path: _data/communaute.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: texte, label: Texte, type: text }
+      - { name: phrase, label: "Phrase mise en valeur", type: string }
+
+  - name: contact
+    label: "11. Contact"
+    type: file
+    path: _data/contact.yml
+    fields:
+      - { name: titre, label: Titre, type: string }
+      - { name: texte, label: Texte, type: text }
+      - { name: texte_whatsapp, label: "Texte de l'encadré WhatsApp", type: text }
