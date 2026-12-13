@@ -1,47 +1,59 @@
 # Site officiel — Aboubacar Sidiki Sanoh / SanohTech
 
-Site statique en un seul fichier (`index.html`). Il n'utilise aucune bibliothèque et n'a besoin d'aucune installation.
+Site en une seule page, publié avec GitHub Pages. **Tout le contenu se modifie sans code** depuis le tableau de bord Pages CMS : https://app.pagescms.org
+
+## Modifier le site sans code (Pages CMS)
+
+1. Va sur https://app.pagescms.org et connecte-toi avec ton compte GitHub.
+2. Ouvre le dépôt `mon-portefolio`.
+3. Choisis une rubrique dans le menu de gauche : Profil & accueil, À propos, Parcours, Activités, SanohTech, Réalisations, Vision, Objectifs, Réseaux sociaux, Communauté, Contact.
+4. Modifie, ajoute, supprime ou réordonne les éléments, puis clique sur **Save** (Enregistrer).
+5. Le site en ligne est mis à jour automatiquement en une à deux minutes.
+
+La photo de profil se change dans « Profil & accueil » (bouton d'envoi d'image). Les images envoyées sont rangées dans le dossier `images/`.
 
 ## Contenu du dossier
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Le site complet : contenu, styles et scripts |
+| `index.html` | La mise en page du site (styles, scripts). Le texte vient des fichiers `_data` |
+| `_data/*.yml` | Le contenu du site, une rubrique par fichier (modifiés par Pages CMS) |
+| `_data/plateformes.yml` | Fichier technique : nom et logo de chaque réseau social |
+| `_includes/icone.html` | Fichier technique : affichage des icônes et des drapeaux |
+| `_config.yml` | Réglages de GitHub Pages |
+| `.pages.yml` | Réglages du tableau de bord Pages CMS (rubriques et champs) |
 | `images/logo.png` | Logo complet SanohTech (1024 × 1024), déclaré à Google comme logo de la marque |
 | `images/favicon-48.png`, `images/favicon-192.png` | Icône du site (monogramme « ST ») : onglet du navigateur, menu, section SanohTech |
 | `images/apple-touch-icon.png` | Icône affichée quand on ajoute le site à l'écran d'accueil d'un iPhone |
-| `favicon.svg` | Ancienne icône (bouclier « S »), plus utilisée |
 | `images/og-image.png` | Image d'aperçu quand le lien est partagé (WhatsApp, Facebook, LinkedIn…) |
-| `images/photo.jpg` | Ta photo professionnelle (carré 800 × 800, recadrée sur le visage) |
+| `images/photo.jpg` | Ta photo professionnelle (carré 800 × 800) |
+| `favicon.svg` | Ancienne icône (bouclier « S »), plus utilisée |
 | `googlea8d63ae3dd60c59b.html` | Fichier de vérification Google Search Console : **ne pas supprimer** |
 | `robots.txt`, `sitemap.xml` | Fichiers pour les moteurs de recherche (Google) |
 
-## Avant la mise en ligne (3 étapes)
+## Adresse du site
 
-1. **Photo.** Ta photo est dans `images/photo.jpg` (carré 800 × 800 px, environ 115 Ko). Pour la changer, remplace ce fichier en gardant le même nom. Si le fichier manque, le site affiche tes initiales « AS ».
-2. **Adresse du site.** Le site est publié avec GitHub Pages à l'adresse https://papasidiki.github.io/mon-portefolio/. Cette adresse est déjà inscrite dans `index.html`, `robots.txt` et `sitemap.xml`. Si tu prends plus tard un nom de domaine (par exemple sanohtech.com), remplace-la partout par la nouvelle.
-3. **Mises à jour.** Chaque modification envoyée sur la branche `main` du dépôt est mise en ligne automatiquement en une à deux minutes.
+Le site est publié à l'adresse https://papasidiki.github.io/mon-portefolio/. Cette adresse est inscrite dans `index.html`, `robots.txt`, `sitemap.xml` et `.pages.yml` (réglage `media.output`). Si tu prends plus tard un nom de domaine (par exemple sanohtech.com), remplace-la partout par la nouvelle.
 
 ## Google Search Console
 
 - **Fait (12 déc. 2026)** : propriété « Préfixe de l'URL » `https://papasidiki.github.io/mon-portefolio/` validée par le fichier `googlea8d63ae3dd60c59b.html` (ne pas le supprimer), sitemap `sitemap.xml` envoyé, indexation de la page d'accueil demandée.
-- **À suivre** : rapports « Sitemaps », « Pages » et « Performances » dans Search Console. Avec une adresse en sous-dossier, Google ne lit pas le `robots.txt` : c'est la soumission du sitemap qui compte.
+- **À suivre** : rapports « Sitemaps », « Pages » et « Performances » dans Search Console.
 
-Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient Aboubacar Sidiki Sanoh, SanohTech et tes profils sociaux (Facebook, TikTok, Instagram, YouTube, LinkedIn, GitHub), et aident Google à comprendre ces liens. Les variantes de ton nom (Aboubakar, Sidiki Sanoh, Sanoh Aboubacar…) sont déclarées dans `alternateName`. Pour en ajouter une, complète cette liste en haut de `index.html`. En revanche, rien ne garantit l'apparition d'un Knowledge Panel : Google en décide seul.
+Le site contient des données structurées Schema.org (`Person`, `Organization` et `WebSite`). Elles relient ton nom, SanohTech et tes réseaux sociaux. Les autres façons d'écrire ton nom (Aboubakar, Sidiki Sanoh, Sanoh Aboubacar…) se gèrent dans Pages CMS, rubrique « Profil & accueil ». Les réseaux ajoutés dans la rubrique « Réseaux sociaux » sont aussi déclarés automatiquement à Google.
 
-Le logo de SanohTech déclaré à Google est `images/logo.png` (Google n'accepte pas le SVG comme logo). Pour le changer, remplace ce fichier par un PNG carré (au moins 512 × 512 px) en gardant le même nom, et remplace aussi les icônes `favicon-48.png`, `favicon-192.png` et `apple-touch-icon.png`.
+Le logo de SanohTech déclaré à Google est `images/logo.png`. Pour le changer, remplace ce fichier par un PNG carré (au moins 512 × 512 px) en gardant le même nom, et remplace aussi les icônes `favicon-48.png`, `favicon-192.png` et `apple-touch-icon.png`.
 
 ## Formulaire de contact
 
-Par défaut, le formulaire vérifie les champs, puis prépare le message dans WhatsApp, adressé au +224 624 704 777. Le visiteur n'a plus qu'à appuyer sur « Envoyer ».
+Par défaut, le formulaire prépare le message dans WhatsApp, adressé au numéro indiqué dans « Profil & accueil ».
 
 Pour recevoir les messages par email à la place :
 
 1. Crée un formulaire gratuit sur https://formspree.io avec ton adresse email.
-2. Dans `index.html`, en bas du fichier, colle l'adresse fournie, par exemple `const FORM_ENDPOINT = "https://formspree.io/f/abcd1234";`
+2. Dans Pages CMS, rubrique « Profil & accueil », colle l'adresse fournie (par exemple `https://formspree.io/f/abcd1234`) dans le champ « Adresse Formspree ».
 
-## Faire évoluer le site
+## Pour aller plus loin (avec du code)
 
-- **Nouvelle réalisation** : dans la section « RÉALISATIONS », copie un bloc `<li class="card">…</li>`, puis change le texte et l'icône (`#i-cap`, `#i-trophy`, `#i-code`, `#i-teach`, `#i-globe`, `#i-rocket`, `#i-phone`, `#i-shield`, `#i-video`, `#i-users`, `#i-laptop`).
-- **Nouvelle section** (certifications, projets, vidéos, articles…) : copie une section entière, de `<section class="band" …>` jusqu'à `</section>`. Donne-lui un `id` unique et ajoute le lien correspondant dans le menu `<nav class="menu">`.
-- **Couleurs** : modifie `--acc` en haut du `<style>`. Il y a une valeur pour le thème clair et une pour le thème sombre.
+- **Nouvelle section** : copie une section entière dans `index.html`, de `<section class="band" …>` jusqu'à `</section>`, crée le fichier `_data` correspondant et ajoute la rubrique dans `.pages.yml`.
+- **Couleurs** : modifie `--acc` en haut du `<style>` dans `index.html`.
